@@ -34,3 +34,7 @@ Apple 天气 WeatherKit WK3 增强模块的自用镜像：空气质量、雨雪�
 上游更新时：下载新版 Release 的 WK3 模块与 wk3-*.bundle.js 脚本，覆盖本仓库同名文件，把模块里脚本链接的
 `https://github.com/patrickyanxxxxx/WeatherKit-WK3/releases/download/<版本>/`
 替换为 `https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/`，订阅链接不变，刷新订阅即可。
+
+
+> 个人留档仓库仅限个人使用，其他人不得使用！！
+> Personal archive repository for personal use only. Others must not use it!!
