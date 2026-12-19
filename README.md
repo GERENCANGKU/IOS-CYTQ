@@ -15,11 +15,11 @@ Apple 天气 WeatherKit WK3 增强模块的自用镜像：空气质量、雨雪�
 
 | 客户端 | 链接 |
 | --- | --- |
-| Loon | https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/iRingo.WeatherKit.WK3.lpx |
-| Egern | https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/iRingo.WeatherKit.WK3.yaml |
-| Surge | https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/iRingo.WeatherKit.WK3.sgmodule |
-| Stash | https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/iRingo.WeatherKit.WK3.stoverride |
-| Quantumult X | https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/iRingo.WeatherKit.WK3.snippet |
+| Loon | https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/iRingo.WeatherKit.WK3.lpx |
+| Egern | https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/iRingo.WeatherKit.WK3.yaml |
+| Surge | https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/iRingo.WeatherKit.WK3.sgmodule |
+| Stash | https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/iRingo.WeatherKit.WK3.stoverride |
+| Quantumult X | https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/iRingo.WeatherKit.WK3.snippet |
 
 脚本（wk3-*-request/response.bundle.js）与模块同放本仓库根目录，模块自动加载，无需单独导入。Quantumult X 的 WK3 二进制天气不转换（上游限制）；Shadowrocket 无经过验证的本机 WK3 模块。
 
@@ -33,7 +33,7 @@ Apple 天气 WeatherKit WK3 增强模块的自用镜像：空气质量、雨雪�
 
 上游更新时：下载新版 Release 的 WK3 模块与 wk3-*.bundle.js 脚本，覆盖本仓库同名文件，把模块里脚本链接的
 `https://github.com/patrickyanxxxxx/WeatherKit-WK3/releases/download/<版本>/`
-替换为 `https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/`，订阅链接不变，刷新订阅即可。
+替换为 `https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/`，订阅链接不变，刷新订阅即可。
 
 
 > 个人留档仓库仅限个人使用，其他人不得使用！！

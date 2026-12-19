@@ -12,15 +12,15 @@ host, tether.edge.apple, reject
 
 #[rewrite_local]
 # WeatherKit.api.availability.response
-^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/availability\/ url script-response-body https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-quantumultx-response.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/availability\/ url script-response-body https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-quantumultx-response.bundle.js
 # WeatherKit.api.airQualityScale.request
-^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/airQualityScale\/ url script-request-header https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/airQualityScale\/ url script-request-header https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
 # WeatherKit.api.weatherAlerts.html.request
-^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weatherAlerts\?(?:[^#]*&)?ids=(?!wk3_)[a-zA-Z0-9][a-zA-Z0-9_-]*-[0-9]{9}(?:&|$) url script-echo-response https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weatherAlerts\?(?:[^#]*&)?ids=(?!wk3_)[a-zA-Z0-9][a-zA-Z0-9_-]*-[0-9]{9}(?:&|$) url script-echo-response https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
 # WeatherKit.api.weatherAlerts.api.request
-^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weatherAlerts\?(?:[^#]*&)?ids=(?:wk3_[^&#]*|-?[0-9]+(?:\.[0-9]+)?,-?[0-9]+(?:\.[0-9]+)?)(?:&|$) url script-echo-response https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weatherAlerts\?(?:[^#]*&)?ids=(?:wk3_[^&#]*|-?[0-9]+(?:\.[0-9]+)?,-?[0-9]+(?:\.[0-9]+)?)(?:&|$) url script-echo-response https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-quantumultx-request.bundle.js
 # WeatherKit.api.weather.response (binary response requires device validation)
-^https?:\/\/weatherkit\.apple\.com\/api\/v[23]\/weather\/ url script-response-body https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-quantumultx-response.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v[23]\/weather\/ url script-response-body https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-quantumultx-response.bundle.js
 
 #[mitm]
 hostname = weatherkit.apple.com

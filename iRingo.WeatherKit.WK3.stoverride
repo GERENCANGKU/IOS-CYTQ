@@ -61,17 +61,17 @@ http:
       argument: *wk3-arguments
 script-providers:
   WeatherKit.api.availability.response:
-    url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-stash-response.bundle.js
+    url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-stash-response.bundle.js
     interval: 86400
   WeatherKit.api.airQualityScale.request:
-    url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-stash-request.bundle.js
+    url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-stash-request.bundle.js
     interval: 86400
   WeatherKit.api.weatherAlerts.html.request:
-    url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-stash-request.bundle.js
+    url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-stash-request.bundle.js
     interval: 86400
   WeatherKit.api.weatherAlerts.api.request:
-    url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-stash-request.bundle.js
+    url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-stash-request.bundle.js
     interval: 86400
   WeatherKit.api.weather.response:
-    url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-stash-response.bundle.js
+    url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-stash-response.bundle.js
     interval: 86400

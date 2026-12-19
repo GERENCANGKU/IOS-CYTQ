@@ -117,7 +117,7 @@ scriptings:
       LogLevel: '{{{LogLevel}}}'
       HTTP_TIMEOUT_MS: '{{{HTTP_TIMEOUT_MS}}}'
     match: '^https://weatherkit\.apple\.com/api/v[12]/availability/'
-    script_url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-egern-response.bundle.js
+    script_url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-egern-response.bundle.js
     timeout: 30
     body_required: true
     binary_body: false
@@ -150,7 +150,7 @@ scriptings:
       LogLevel: '{{{LogLevel}}}'
       HTTP_TIMEOUT_MS: '{{{HTTP_TIMEOUT_MS}}}'
     match: '^https://weatherkit\.apple\.com/api/v[12]/airQualityScale/'
-    script_url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-egern-request.bundle.js
+    script_url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-egern-request.bundle.js
     timeout: 30
     body_required: false
     binary_body: false
@@ -182,7 +182,7 @@ scriptings:
       LogLevel: '{{{LogLevel}}}'
       HTTP_TIMEOUT_MS: '{{{HTTP_TIMEOUT_MS}}}'
     match: '^https://weatherkit\.apple\.com/api/v[12]/weatherAlerts\?(?:[^#]*&)?ids=(?!wk3_)[a-zA-Z0-9][a-zA-Z0-9_-]*-[0-9]{9}(?:&|$)'
-    script_url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-egern-request.bundle.js
+    script_url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-egern-request.bundle.js
     timeout: 30
     body_required: false
     binary_body: false
@@ -214,7 +214,7 @@ scriptings:
       LogLevel: '{{{LogLevel}}}'
       HTTP_TIMEOUT_MS: '{{{HTTP_TIMEOUT_MS}}}'
     match: '^https://weatherkit\.apple\.com/api/v[12]/weatherAlerts\?(?:[^#]*&)?ids=(?:wk3_[^&#]*|-?[0-9]+(?:\.[0-9]+)?,-?[0-9]+(?:\.[0-9]+)?)(?:&|$)'
-    script_url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-egern-request.bundle.js
+    script_url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-egern-request.bundle.js
     timeout: 30
     body_required: false
     binary_body: false
@@ -246,7 +246,7 @@ scriptings:
       LogLevel: '{{{LogLevel}}}'
       HTTP_TIMEOUT_MS: '{{{HTTP_TIMEOUT_MS}}}'
     match: '^https://weatherkit\.apple\.com/api/v[23]/weather/'
-    script_url: https://raw.githubusercontent.com/kaifangshijie/IOS-CYTQ/main/wk3-egern-response.bundle.js
+    script_url: https://raw.githubusercontent.com/gerencangku/IOS-CYTQ/main/wk3-egern-response.bundle.js
     timeout: 30
     body_required: true
     binary_body: true
